@@ -12,14 +12,14 @@ function e(string $value): string
 $teamMembers = [
     [
         'no' => '01',
-        'nim' => '1924',
+        'nim' => '19241368',
         'name' => 'Zaizatun Solichah',
         'initials' => 'ZS',
         'badge' => 'Anggota 1',
     ],
     [
         'no' => '02',
-        'nim' => '1924',
+        'nim' => '19241653',
         'name' => 'Kayla Nurrahma',
         'initials' => 'KN',
         'badge' => 'Anggota 2',
